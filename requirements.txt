@@ -1,0 +1,8 @@
+# 直接依赖（免费层即可跑通）
+# qq-botpy-v2：QQ 开放平台 SDK（兼容原版 botpy 写法）
+qq-botpy-v2==1.0.2
+# trafilatura：新闻正文抽取；没装也能跑，会回退到 <p> 正则
+trafilatura==2.4.0
+
+# 不需要 python-dotenv：bot.py 自带一个简单的 .env 读取器
+# 其余只用 Python 3.10+ 标准库；工具层调外部接口用系统 curl（Linux/macOS 自带）

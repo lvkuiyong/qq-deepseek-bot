@@ -1,0 +1,22 @@
+# 凭证与本地数据
+.env
+*.db
+*.log
+latency.json
+history/
+last_news/
+images/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 可选图片后端是本地实现，不进仓库（示例文件 image_backend.example.py 除外）
+image_backend.py
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store

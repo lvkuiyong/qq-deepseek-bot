@@ -1,0 +1,17 @@
+[Unit]
+Description=QQ DeepSeek Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# 按你的实际部署改下面三行：运行用户、目录、启动脚本
+User=qqbot
+WorkingDirectory=/opt/qq-deepseek-bot
+ExecStart=/opt/qq-deepseek-bot/start-bot.sh
+Restart=always
+RestartSec=10
+# 日志走 journal，查看：journalctl -u qqbot -f
+
+[Install]
+WantedBy=multi-user.target
